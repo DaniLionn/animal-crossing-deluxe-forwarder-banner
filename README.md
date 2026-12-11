@@ -3,7 +3,12 @@ A USB loader banner and forwarder for Cuyler's Animal Crossing Deluxe mod that I
 
 Based off of LinkToTheAsh's GameCube forwarder wads, and was created using the template files provided in that repository.
 
+I have tested these on a real Wii and they work properly.
+
 https://github.com/LinkToTheAsh/GameCube-Banners-for-Wii-USB-Loaders
+
+![Icon](menu_icon.png)
+![Banner](banner.png)
 
 # INSTALLATION
 ## Forwarder
